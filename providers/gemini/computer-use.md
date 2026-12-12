@@ -29,7 +29,7 @@
 7. 生成后立即复制 key
 8. 本地保存为环境变量名：`GEMINI_API_KEY`
 9. 建议默认模型记录为：
-   - 优先选择 AI Studio 当前推荐且定价页明确支持 Free tier 的 `Flash` 系列模型；官方当前 Free tier 仅开放部分模型并提供免费输入、输出 token；模型页已列出 Gemini 4 系列，具体模型和调用模式需逐行核对
+   - 优先选择 AI Studio 当前推荐且定价页明确支持 Free tier 的 `Flash` 系列模型；官方当前 Free tier 仅开放部分模型并提供免费输入、输出 token；Gemini 4 不是整体免费，定价页当前明确 `Gemini 4 Carbon` 和 `Gemini 4 Neon` 不在 Free tier，具体模型和调用模式需逐行核对
    - 模板默认值仍保留为已验证过的 `gemini-2.5-flash`，导入前按官方模型页复核
 10. 把 key 填入 CC Switch；如走 Gemini 官方 OpenAI compatibility，可记录当前官方兼容端点 `https://generativelanguage.googleapis.com/v1beta/openai/`；如果下游要求完整 Responses API，仍建议先经兼容代理验证
 

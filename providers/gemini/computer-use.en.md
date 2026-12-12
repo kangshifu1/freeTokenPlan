@@ -27,7 +27,7 @@
 7. Copy the generated key immediately
 8. Save it locally as `GEMINI_API_KEY`
 9. Record suggested starter models:
-   - Prefer a current `Flash` family model that the pricing page explicitly supports on the Free tier; the official Free tier currently offers free input and output tokens for limited model access; the model page now lists Gemini 4, so verify the selected model and call mode row by row
+   - Prefer a current `Flash` family model that the pricing page explicitly supports on the Free tier; the official Free tier offers free input and output tokens only for limited model access. Gemini 4 is not uniformly free—the pricing page currently marks `Gemini 4 Carbon` and `Gemini 4 Neon` as unavailable on the Free tier—so verify the selected model and call mode row by row
    - The template default remains the previously verified `gemini-2.5-flash`; re-check the official model page before import
 10. For `CC Switch`, record the current official Gemini OpenAI compatibility endpoint `https://generativelanguage.googleapis.com/v1beta/openai/` if you use it; if the downstream tool requires full Responses API behavior, validate through a compatible gateway first
 
